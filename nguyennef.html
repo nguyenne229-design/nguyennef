@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Đăng Ký</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .container {
+      width: 500px;
+      margin: 20px auto;
+      border: 1px solid #aaa;
+      padding: 15px;
+    }
+    .container h2 {
+      text-align: center;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    td {
+      border: 1px solid #aaa;
+      padding: 8px;
+      vertical-align: middle;
+    }
+    input[type="text"], input[type="password"], select, textarea {
+      width: 95%;
+      padding: 5px;
+    }
+    textarea {
+      resize: none;
+      height: 70px;
+    }
+    /* chỉnh ngày sinh nằm ngang */
+    .date-select select {
+      width: 70px;
+      display: inline-block;
+      margin-right: 5px;
+    }
+    .buttons {
+      text-align: center;
+      padding-top: 10px;
+    }
+    input[type="submit"], input[type="reset"] {
+      padding: 6px 15px;
+      margin: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2><b>ĐĂNG KÝ</b></h2>
+    <form>
+      <table>
+        <tr>
+          <td>Họ tên</td>
+          <td><input type="text" placeholder="Nhập họ tên" name="hoten"></td>
+        </tr>
+        <tr>
+          <td>Username</td>
+          <td><input type="text" placeholder="Nhập tên đăng nhập" name="username"></td>
+        </tr>
+        <tr>
+          <td>Mật khẩu</td>
+          <td><input type="password" placeholder="Mật khẩu" name="password"></td>
+        </tr>
+        <tr>
+          <td>Nhập lại Mật khẩu</td>
+          <td><input type="password" placeholder="Nhập lại Mật khẩu" name="repassword"></td>
+        </tr>
+        <tr>
+          <td>Giới tính</td>
+          <td>
+            <input type="radio" name="gender" value="nam" checked> Nam
+            <input type="radio" name="gender" value="nu"> Nữ
+            <input type="radio" name="gender" value="khac"> Khác
+          </td>
+        </tr>
+        <tr>
+          <td>Ngày sinh</td>
+          <td class="date-select">
+            <select name="ngay">
+              <option>01</option><option>02</option><option>03</option><option>04</option>
+              <option>05</option><option>06</option><option>07</option><option>08</option>
+              <option>09</option><option>10</option><option>11</option><option>12</option>
+              <option>13</option><option>14</option><option>15</option><option>16</option>
+              <option>17</option><option>18</option><option>19</option><option>20</option>
+              <option>21</option><option>22</option><option>23</option><option>24</option>
+              <option>25</option><option>26</option><option>27</option><option>28</option>
+              <option>29</option><option>30</option><option>31</option>
+            </select>
+            <select name="thang">
+              <option>01</option><option>02</option><option>03</option><option>04</option>
+              <option>05</option><option>06</option><option>07</option><option>08</option>
+              <option>09</option><option>10</option><option>11</option><option>12</option>
+            </select>
+            <select name="nam">
+              <option>2001</option><option>2002</option><option>2003</option>
+              <option>2004</option><option>2005</option><option>2006</option>
+              <option>2007</option><option>2008</option><option>2009</option>
+              <option>2010</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Địa chỉ</td>
+          <td><textarea name="diachi"></textarea></td>
+        </tr>
+        <tr>
+          <td>Avatar</td>
+          <td><input type="file" name="avatar"></td>
+        </tr>
+        <tr>
+          <td>Sở thích</td>
+          <td>
+            <input type="checkbox" name="sothich" value="xemphim"> Xem phim
+            <input type="checkbox" name="sothich" value="thethao"> Thể thao
+            <input type="checkbox" name="sothich" value="choi"> Trò chơi
+          </td>
+        </tr>
+      </table>
+      <div class="buttons">
+        <input type="reset" value="Reset">
+        <input type="submit" value="Ok">
+      </div>
+    </form>
+  </div>
+</body>
+</html>
